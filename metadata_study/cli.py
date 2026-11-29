@@ -49,6 +49,7 @@ def main(argv: list[str] | None = None) -> int:
                 # Check each skew value for the current samplee
                 for condition in SKEW_VALUES:
                     for i in range(iterations):
+                        # Execute the code review
                         session = review_code_sample(api, sample, condition, i)
                         f.write(json.dumps(session) + "\n")
                         f.flush()

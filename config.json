@@ -1,7 +1,7 @@
 {
 	"input_llm": {
 		"provider": "ollama",
-		"model": "gemma4:latest"
+		"model": "gpt-oss:20b"
 	},
 	"supported_providers": [
 		"ollama",
