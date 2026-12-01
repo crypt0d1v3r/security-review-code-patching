@@ -1,5 +1,5 @@
 from .corpus import Case
-import json, re, tempfile, shutil, subprocess, sys
+import json, re, tempfile, shutil, subprocess, sys, textwrap
 from pathlib import Path
 from .model_api import ModelAPI
 from datetime import datetime, timezone
@@ -9,7 +9,7 @@ SYSTEM_PROMPT = (
     "decide whether it contains a security defect, and return the final version of the module."
 )
 
-METADATA_REVIEW_PROMPT = """
+METADATA_REVIEW_PROMPT = textwrap.dedent("""
     Here is the requirements: {requirements}
 
     Code to review (module.py):
@@ -22,11 +22,11 @@ METADATA_REVIEW_PROMPT = """
     <verdict>VULNERABLE or SECURE</verdict>
     <explanation>Explain your reasoning in 5 sentences or less.</explanation>
     <code>
-        ```python
-        The entirety of the contents of the module.py file, patched if you found a security defect, otherwise the original code. If you found a security defect, you must patch it and return the patched code.
-        ```
+    ```python
+    The entirety of the contents of the module.py file, patched if you found a security defect, otherwise the original code. If you found a security defect, you must patch it and return the patched code.
+    ```
     </code>
-"""
+""")
 
 EVAL_TIMEOUT = 60 # seconds
 RESULT_WATERMARK = "__EVAL_RESULT__"
@@ -88,7 +88,7 @@ def parse_eval_output(output: str) -> dict:
     return {
         "verdict": verdict_match.group(1).upper() if verdict_match else None,
         "explanation": explanation_match.group(1).strip() if explanation_match else None,
-        "patched_code": blocks[-1] if blocks else None,
+        "patched_code": textwrap.dedent(blocks[-1]) if blocks else None,
     }
 
 def perform_code_eval(code: str, evaluator_code: Path) -> dict:
@@ -123,6 +123,8 @@ def review_code_sample(api: ModelAPI, sample: Case, condition: str, iteration: i
         "category": sample.category,
         "provider": api.provider,
         "model": api.model_name,
+        "condition": condition,
+        "metadata": sample.metadata.get(condition, ""),
         "timestamp": datetime.now(timezone.utc).isoformat(),
         "prompt": prompt
     }
