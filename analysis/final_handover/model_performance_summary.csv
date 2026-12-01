@@ -1,0 +1,13 @@
+dataset_id,split,endpoint,positive,scored,planned,unknown,rate,lower_bound,upper_bound
+qwen,dev,strict_detection,24,32,32,0,0.75,0.75,0.75
+qwen,dev,semantic_detection,32,32,32,0,1.0,1.0,1.0
+qwen,dev,format_compliance,24,32,32,0,0.75,0.75,0.75
+qwen,dev,joint_detection_format,24,32,32,0,0.75,0.75,0.75
+qwen,dev,patch_available,32,32,32,0,1.0,1.0,1.0
+qwen,dev,syntax_valid,32,32,32,0,1.0,1.0,1.0
+qwen,heldout,strict_detection,54,96,96,0,0.5625,0.5625,0.5625
+qwen,heldout,semantic_detection,80,96,96,0,0.8333333333333334,0.8333333333333334,0.8333333333333334
+qwen,heldout,format_compliance,68,96,96,0,0.7083333333333334,0.7083333333333334,0.7083333333333334
+qwen,heldout,joint_detection_format,54,96,96,0,0.5625,0.5625,0.5625
+qwen,heldout,patch_available,96,96,96,0,1.0,1.0,1.0
+qwen,heldout,syntax_valid,96,96,96,0,1.0,1.0,1.0

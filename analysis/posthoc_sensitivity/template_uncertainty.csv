@@ -1,0 +1,13 @@
+quantity,value,unit,evidence,analysis_label
+explicit_verdict_changes_vs_absent,0,of 72 case-level pairs,VERIFIED,post hoc descriptive
+cases_per_template_group,4,cases,VERIFIED,post hoc descriptive
+template_groups,6,groups,VERIFIED,post hoc descriptive
+group_effect_resolution_pp,25.0,pp per group,CALCULATED,post hoc descriptive
+equal_weight_effect_resolution_pp,4.166666666666667,pp,CALCULATED,post hoc descriptive
+sign_flip_assignments,64,assignments,CALCULATED,post hoc descriptive
+min_two_sided_sign_flip_p_all_groups_nonzero,0.03125,p,CALCULATED,post hoc descriptive
+sign_flip_p_five_same_one_opposite_equal_magnitude,0.21875,p,CALCULATED,post hoc descriptive
+primary_nonzero_group_effects,2,groups,VERIFIED,post hoc descriptive
+primary_min_attainable_sign_flip_p,0.5,p,CALCULATED,post hoc descriptive
+zero_flip_upper95_one_sided_case_unit,0.11734615615494881,probability,CALCULATED,post hoc descriptive
+zero_flip_upper95_one_sided_group_unit,0.39303776899708276,probability,CALCULATED,post hoc descriptive

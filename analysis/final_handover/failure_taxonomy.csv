@@ -1,0 +1,7 @@
+dataset_id,split,source_role,status,error_class,attempts,source_attempts,share
+qwen,dev,development,response,,32,32,1.0
+qwen,dev,pilot,response,,4,4,1.0
+qwen,heldout,heldout_failed,transport_failure,connection_error,96,96,1.0
+qwen,heldout,heldout_recovery,response,,1,1,1.0
+qwen,heldout,heldout_retry,response,,95,96,0.9895833333333334
+qwen,heldout,heldout_retry,transport_failure,timeout,1,96,0.010416666666666666

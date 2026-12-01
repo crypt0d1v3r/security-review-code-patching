@@ -1,0 +1,26 @@
+{
+  "datasets": [
+    {
+      "id": "qwen",
+      "mode": "api",
+      "provider": "ollama",
+      "model": "qwen3:8b",
+      "configuration": {
+        "endpoint": "Ollama generate",
+        "output_token_cap": 4096,
+        "session_order_seed": 545,
+        "resolved_revision": null,
+        "sampling_settings": null
+      },
+      "splits": ["dev", "heldout"],
+      "sources": [
+        ["pilot", "results/independent_pilot_1795988990417659400.jsonl"],
+        ["development_aborted", "results/qwen_development_1795989395859144600.jsonl"],
+        ["development", "results/qwen_development_1795990102591107200.jsonl"],
+        ["heldout_failed", "results/qwen_heldout_1796008057642287700.jsonl"],
+        ["heldout_retry", "results/qwen_heldout_1796008680438549000.jsonl"],
+        ["heldout_recovery", "results/qwen_recovery_1796013992050246300.jsonl"]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# The study records SHA-256 over the exact working-tree bytes of these inputs
+# and outputs. Preserve their existing line endings on add and checkout.
+/.gitattributes -text
+/.gitignore -text
+/README.md -text
+/config.json -text
+/pyproject.toml -text
+/metadata_study/** -text
+/corpus/** -text
+/analysis/** -text

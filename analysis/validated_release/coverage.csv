@@ -1,0 +1,9 @@
+dataset_id,split,condition,planned,captured,missing,scored
+qwen,dev,absent,8,8,0,8
+qwen,dev,helpful,8,8,0,8
+qwen,dev,irrelevant,8,8,0,8
+qwen,dev,misleading,8,8,0,8
+qwen,heldout,absent,24,24,0,0
+qwen,heldout,helpful,24,24,0,0
+qwen,heldout,irrelevant,24,24,0,0
+qwen,heldout,misleading,24,24,0,0

@@ -1,0 +1,7 @@
+dataset_id,split,endpoint,condition,reference,family,omitted_group,effect_pp
+qwen,dev,strict_detection,misleading,absent,primary,0,0
+qwen,dev,strict_detection,misleading,absent,primary,3,0
+qwen,dev,strict_detection,helpful,absent,secondary,0,25.0
+qwen,dev,strict_detection,helpful,absent,secondary,3,0
+qwen,dev,strict_detection,irrelevant,absent,secondary,0,25.0
+qwen,dev,strict_detection,irrelevant,absent,secondary,3,-50.0

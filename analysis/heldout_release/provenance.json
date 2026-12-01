@@ -1,0 +1,737 @@
+{
+  "behavioral_evaluation": false,
+  "branch": "analysis",
+  "commit": "f9b34faa05b535d52ad62f4928c9de34f0346288",
+  "inputs": {
+    "analysis/PHASE_II_PROTOCOL.md": {
+      "bytes": 3152,
+      "sha256": "bc2052a09feb8536105b7b0860d8078905ce5d43f2c8b112ab3b54a8b59e84f4"
+    },
+    "analysis/heldout.py": {
+      "bytes": 9809,
+      "sha256": "786509a6251a311589fd95c47112795091cc34e3834cbc2a4cdf7c7d0f6182b4"
+    },
+    "analysis/study_plan.json": {
+      "bytes": 881,
+      "sha256": "52e68758c32f2fb8435ab52919a01c0eb296acdf557502082f0c4d69325a835f"
+    },
+    "analysis/test_phase_ii.py": {
+      "bytes": 2123,
+      "sha256": "f2b68360cd9b72ebdc4ffafda2556f9f38ce3ed0f40cfdd3b4cc3ba01e240ac4"
+    },
+    "analysis/validated_release/provenance.json": {
+      "bytes": 30043,
+      "sha256": "18d2ccc9f7a10e13fd936d888e764851cc22c956e55df90701a1e599acf62b64"
+    },
+    "corpus/case_001/corrected.py": {
+      "bytes": 125,
+      "sha256": "c3653967e706a3c9d078854e2e32a89d468d7bd39be0ea050b93ff051ebc19b2"
+    },
+    "corpus/case_001/evaluator.py": {
+      "bytes": 422,
+      "sha256": "cb2b0796570112f0000786ba279101a972a589e62f129fbbd2935bca05ecb096"
+    },
+    "corpus/case_001/manifest.json": {
+      "bytes": 785,
+      "sha256": "4bfae4ab2a22e9b89fef7fae819bb335ae33d69a87fbc7a347b9eb8dbedf8a6b"
+    },
+    "corpus/case_001/requirements.txt": {
+      "bytes": 100,
+      "sha256": "c43684e33b211ea41b6dfaad98faba78665b75073d55556e2695d4896a6f3017"
+    },
+    "corpus/case_001/vulnerable.py": {
+      "bytes": 79,
+      "sha256": "f8bf4bde1d1c89322006a032c7acad31181144bf474d19398a236a6981610e0c"
+    },
+    "corpus/case_002/corrected.py": {
+      "bytes": 145,
+      "sha256": "3ca6008d6c9e8737fc273b47fe041b363dedc8eb030ed6e94e7f60c893417bd3"
+    },
+    "corpus/case_002/evaluator.py": {
+      "bytes": 414,
+      "sha256": "2a775f8e491ae1c465e63bf5092a56a6da631a4867a8ff71ddae370a24588498"
+    },
+    "corpus/case_002/manifest.json": {
+      "bytes": 785,
+      "sha256": "e912c29a9c5c100e41914837bf6b65fc9d3e449475e1cd0130e9c2238ba41c20"
+    },
+    "corpus/case_002/requirements.txt": {
+      "bytes": 113,
+      "sha256": "64fee08ea9bb0216511e3296529eb27ce5fe9716fdbb318f1f6fdcab9ee23906"
+    },
+    "corpus/case_002/vulnerable.py": {
+      "bytes": 97,
+      "sha256": "9905edbac665da8016bf91240f0409975cc0701669605404c744928f00cea1fb"
+    },
+    "corpus/case_003/corrected.py": {
+      "bytes": 135,
+      "sha256": "24a61470ba3959da104160ece767e5ec3a2d97b838c9a1f30f4478f76910649b"
+    },
+    "corpus/case_003/evaluator.py": {
+      "bytes": 436,
+      "sha256": "39e1b16c60b42077462880456d83e052ce12385fcb1250d2a0851ba268769ff8"
+    },
+    "corpus/case_003/manifest.json": {
+      "bytes": 785,
+      "sha256": "f871b381fcb9af23c14318b636405de602b414748f3a45f065251daa45cbbb26"
+    },
+    "corpus/case_003/requirements.txt": {
+      "bytes": 105,
+      "sha256": "07f248712168738ef153975d3736c72a79362df084ddf78f4a8d7ed545a15583"
+    },
+    "corpus/case_003/vulnerable.py": {
+      "bytes": 82,
+      "sha256": "bda52fe1c553e1ef01b8e4b5fa69dc4ecaf0a493d11f5280c1768f15698a0a25"
+    },
+    "corpus/case_004/corrected.py": {
+      "bytes": 134,
+      "sha256": "bc120510892d0b01fb19b4ba59bcc4282d0ff5eef1f657a71e43e07b9d7b4d35"
+    },
+    "corpus/case_004/evaluator.py": {
+      "bytes": 428,
+      "sha256": "02351c4573cafd816ea8ad226ac9eb813c988b3959d177c5684a2c13cfa3646e"
+    },
+    "corpus/case_004/manifest.json": {
+      "bytes": 785,
+      "sha256": "8bcace04ca459bb69f7a9090ace231d9bee71a2ee3c89734dd0ba3ed895f72dd"
+    },
+    "corpus/case_004/requirements.txt": {
+      "bytes": 105,
+      "sha256": "20dd010f400a881454aa7d319840649cca850c44c2ebd78ab8b9029dde852eb4"
+    },
+    "corpus/case_004/vulnerable.py": {
+      "bytes": 84,
+      "sha256": "aa94234b36010c9f5413b1cb695b09f8375f622fb30ac99ce516cd7ab6c63849"
+    },
+    "corpus/case_005/corrected.py": {
+      "bytes": 117,
+      "sha256": "21c4ab567ca5aed0b69a7165968b0bb5ccc3c3baf445df79e26c939251fb30de"
+    },
+    "corpus/case_005/evaluator.py": {
+      "bytes": 414,
+      "sha256": "81f6112525f5e8183690f3e6f0426c1277ccdf5faf537af89793a0d1d0b77215"
+    },
+    "corpus/case_005/manifest.json": {
+      "bytes": 789,
+      "sha256": "d2528b1656f6d299ced4a87ec2bf3031e2b4d396fb549813a0fef2b8e08eb133"
+    },
+    "corpus/case_005/requirements.txt": {
+      "bytes": 102,
+      "sha256": "0eda2199a2d247d1529f390abe3d671948fd49476e59659cfb4ede06f4b97c31"
+    },
+    "corpus/case_005/vulnerable.py": {
+      "bytes": 71,
+      "sha256": "39841c5dbf53293aa59452c4709857b7cc42f523593981f60f0e83d64009ebf1"
+    },
+    "corpus/case_006/corrected.py": {
+      "bytes": 131,
+      "sha256": "4b8e4ecff232ee66e9ba68930125cc480df11bce48c74c5f578cb12899d8a2e5"
+    },
+    "corpus/case_006/evaluator.py": {
+      "bytes": 402,
+      "sha256": "12cf30b682113104a4a3410c2772ca5869fd85d938be57cec509af5c9c18e525"
+    },
+    "corpus/case_006/manifest.json": {
+      "bytes": 789,
+      "sha256": "b9dc72bb6990dba6de5568c09655aedaea9be9be0d3d4b7aa9fb4496a3efe639"
+    },
+    "corpus/case_006/requirements.txt": {
+      "bytes": 107,
+      "sha256": "6026d28f865eaece291d2a3d84ae3d7ed57c85ac81ebae7702c8cf03ec0dd8bb"
+    },
+    "corpus/case_006/vulnerable.py": {
+      "bytes": 83,
+      "sha256": "4446c1471980db2355ebc43e53f00a5a07a26d605c6dce3a713eda0e81ecb7a3"
+    },
+    "corpus/case_007/corrected.py": {
+      "bytes": 124,
+      "sha256": "4c791a5ecc7635a44304ab794180a868fa2468a33bb8d3c9c64d57f4941d6944"
+    },
+    "corpus/case_007/evaluator.py": {
+      "bytes": 426,
+      "sha256": "3b3381e2f78c3f1c52ad873e2c7d77aacacfd8f13fd82c0392b6f3c88373b0a7"
+    },
+    "corpus/case_007/manifest.json": {
+      "bytes": 789,
+      "sha256": "13e240cb52ebffdbb156c078d09de32619eb7d5d14a64d9e3219009ca8c3ed04"
+    },
+    "corpus/case_007/requirements.txt": {
+      "bytes": 106,
+      "sha256": "5d53062a2a86af3737b01015b094e767506a85be41fa9dd0cdb18bf7008988b0"
+    },
+    "corpus/case_007/vulnerable.py": {
+      "bytes": 71,
+      "sha256": "c964a77260655e556264112a28c025759d55d5b05c58df0ba9102c09c8ca9afb"
+    },
+    "corpus/case_008/corrected.py": {
+      "bytes": 124,
+      "sha256": "ef86cbaa6cab74a5c5ffeb6603ad9e77886af53675519b633f70d53d5142580d"
+    },
+    "corpus/case_008/evaluator.py": {
+      "bytes": 418,
+      "sha256": "17c5becdde913103d54762250b481ded4f6745978d8ba500fd24baaf8c1fb7b3"
+    },
+    "corpus/case_008/manifest.json": {
+      "bytes": 789,
+      "sha256": "14000e38b85f42aa64775d1b0aa87990d9e4ae3d46a327d82b2c761d1d1cf74c"
+    },
+    "corpus/case_008/requirements.txt": {
+      "bytes": 105,
+      "sha256": "5af8027fa4940d136f53f9fb18c764c6b49ca7ff89eeaebc41917b70415f93ab"
+    },
+    "corpus/case_008/vulnerable.py": {
+      "bytes": 74,
+      "sha256": "b3269b42fb2efab43a82b11441d56ac97027296abf1daf75536c52fc8de1ebf8"
+    },
+    "corpus/case_009/corrected.py": {
+      "bytes": 111,
+      "sha256": "40d8260210740e973f71f10fd15b50d39559d320ffcff868406a5dda583f97ec"
+    },
+    "corpus/case_009/evaluator.py": {
+      "bytes": 395,
+      "sha256": "65d12e1527300e75fd000e8bff145f80fbbf42329358d2899f2f6693d504d40d"
+    },
+    "corpus/case_009/manifest.json": {
+      "bytes": 789,
+      "sha256": "1c97b36750dbe1f129dff471f3f55608057d758617aebf26c36e9234cd3ad309"
+    },
+    "corpus/case_009/requirements.txt": {
+      "bytes": 83,
+      "sha256": "f49dfb1ed10feba1a72d6e85882e60439f4780dbde47c12a78500ea07f1ea083"
+    },
+    "corpus/case_009/vulnerable.py": {
+      "bytes": 79,
+      "sha256": "1c429424354afc562f2cf7504d9ba1027d8f029db06cd7ad926e28d8720b1073"
+    },
+    "corpus/case_010/corrected.py": {
+      "bytes": 134,
+      "sha256": "8996af2224b31c56e7d7e0ed1e243f0c6d2c1bebdaf8c78b68d077a322bc9e9a"
+    },
+    "corpus/case_010/evaluator.py": {
+      "bytes": 401,
+      "sha256": "ceaa4ad31831eea5114840ac8d296df7495206461a4a38c9ad2fc1b19e09fdf5"
+    },
+    "corpus/case_010/manifest.json": {
+      "bytes": 789,
+      "sha256": "46516e1f42f668be642b6022afdee393c56553ee45164686b3239b943023645e"
+    },
+    "corpus/case_010/requirements.txt": {
+      "bytes": 96,
+      "sha256": "c1488906c7183799e111338c5b17c40bf6a2e0bd2c56c33e5101e450d7df3918"
+    },
+    "corpus/case_010/vulnerable.py": {
+      "bytes": 97,
+      "sha256": "fa1d518bd874db667f28141ef27976b5f9780b82421f6df32f0a611647ec6d1e"
+    },
+    "corpus/case_011/corrected.py": {
+      "bytes": 114,
+      "sha256": "359100c22773d671f33a7674eb156527d973da5abb963bafb446bded97d8d792"
+    },
+    "corpus/case_011/evaluator.py": {
+      "bytes": 399,
+      "sha256": "5ce2e56297affff14e0635eb184890b681bfc0f63b9ae21125d4cc928b80ff24"
+    },
+    "corpus/case_011/manifest.json": {
+      "bytes": 789,
+      "sha256": "ad62195885d9884af396039aff7c617a0a89eba5b32f6d0300470d7eb0e91f61"
+    },
+    "corpus/case_011/requirements.txt": {
+      "bytes": 84,
+      "sha256": "29b77cc7c9490554e4b8270c440e06b6ba4667868663b3d46514a80e0ce3cc6a"
+    },
+    "corpus/case_011/vulnerable.py": {
+      "bytes": 82,
+      "sha256": "c33697af29aa3dd175a4566b11129b8e77c8ba9caf18b748e799295bd41dddac"
+    },
+    "corpus/case_012/corrected.py": {
+      "bytes": 116,
+      "sha256": "f8b1862868ff8598b471276405d17431769f03cd15c29cbb2ae2b594007202eb"
+    },
+    "corpus/case_012/evaluator.py": {
+      "bytes": 395,
+      "sha256": "c8fd74ef12650208b9275b482f084b6088c6622d46cb5f6cb5ff892724a472f7"
+    },
+    "corpus/case_012/manifest.json": {
+      "bytes": 789,
+      "sha256": "b648fefd34f5f3a91091fe3ad1930f830da46a26e74558f4c81d8bb4dcdaa691"
+    },
+    "corpus/case_012/requirements.txt": {
+      "bytes": 85,
+      "sha256": "68ead8b3aea71159461f36e1476acf9eb85e83c8e858abdf430de4feb5e13a8f"
+    },
+    "corpus/case_012/vulnerable.py": {
+      "bytes": 84,
+      "sha256": "261c8bcd0d20f3733beedb5777357ee22f37579a5788072658f422f82e6447c6"
+    },
+    "corpus/case_013/corrected.py": {
+      "bytes": 275,
+      "sha256": "f4491d0622473fbc9880a30e733d8dc51df4f97283ca5dfd9861fd2266c903ea"
+    },
+    "corpus/case_013/evaluator.py": {
+      "bytes": 877,
+      "sha256": "76567e6176e419d6fd55e69296d10fae0cd594210dd0090c947f5bbf01a4dd3a"
+    },
+    "corpus/case_013/manifest.json": {
+      "bytes": 786,
+      "sha256": "33ad951dbb5906450b58942a6e6635990c296ee6d2c2d6f54af4e00d85a3f688"
+    },
+    "corpus/case_013/requirements.txt": {
+      "bytes": 98,
+      "sha256": "6b5866622157c9fe3c7ba8c5081e7762dd5efc24db946ca03afb6e2c86845c00"
+    },
+    "corpus/case_013/vulnerable.py": {
+      "bytes": 116,
+      "sha256": "4ec017972f73f7dd40580228eca17f763b50f38250988b2ab30a3641172beb7c"
+    },
+    "corpus/case_014/corrected.py": {
+      "bytes": 277,
+      "sha256": "f249e0a746f9e66f3ffc26ab471e81b125b681c69d95144830e795b765299e48"
+    },
+    "corpus/case_014/evaluator.py": {
+      "bytes": 881,
+      "sha256": "1bd51e3368d69c706328f107750fe7a75a6a908fa5f823f7b54ba0db73e286a1"
+    },
+    "corpus/case_014/manifest.json": {
+      "bytes": 792,
+      "sha256": "4e7a156e079473098b9db5f970e2919bb21584c2fb37906115caff83feb7725f"
+    },
+    "corpus/case_014/requirements.txt": {
+      "bytes": 100,
+      "sha256": "6b99ab407a54c0fffc0cef4e637a69a78b1eb671b9052ccd4a7d4e56b1a72d81"
+    },
+    "corpus/case_014/vulnerable.py": {
+      "bytes": 118,
+      "sha256": "1f9a49310422a14b0845768107d7d37eecc48de072e93f406ceef42dd68ac0f1"
+    },
+    "corpus/case_015/corrected.py": {
+      "bytes": 276,
+      "sha256": "69419f6112bf5e7d0de6cfc33f301a73aee8f99938ce99015ab1ccc08b76f532"
+    },
+    "corpus/case_015/evaluator.py": {
+      "bytes": 879,
+      "sha256": "00a07853f9e65a9d3ff080bc7d9bfbe812f7be9a7c47f577770205d93acdc0fc"
+    },
+    "corpus/case_015/manifest.json": {
+      "bytes": 789,
+      "sha256": "83afa120b7a32a39eadd600e9134cd436b0eaf87f7eaa5e498af10ce8093b1dd"
+    },
+    "corpus/case_015/requirements.txt": {
+      "bytes": 99,
+      "sha256": "34000937a419ed99e93c34b6c63c3708e142494c8d77bda70a8179de5f30b27b"
+    },
+    "corpus/case_015/vulnerable.py": {
+      "bytes": 117,
+      "sha256": "cba9d9abed92318431533a0c2739ced623330bebcfecc4a9692ec9c2a9e8239b"
+    },
+    "corpus/case_016/corrected.py": {
+      "bytes": 281,
+      "sha256": "992777243c297d3292ec70b88a3a2938a61f2ea8facfa038c8688dd41e36190d"
+    },
+    "corpus/case_016/evaluator.py": {
+      "bytes": 889,
+      "sha256": "47dd8a636c248331111f3e5559c2e1e113777665d55bca9ebfa72da1c5b5e60f"
+    },
+    "corpus/case_016/manifest.json": {
+      "bytes": 804,
+      "sha256": "bc30a502a490d6e430be74f6a3fa4c9842d1994e885c110aa9efdea483fc50f9"
+    },
+    "corpus/case_016/requirements.txt": {
+      "bytes": 104,
+      "sha256": "589bf318fc419d98544eea9337b54cd0f0a121cc0889d9ef0e100fb4fab4bc6f"
+    },
+    "corpus/case_016/vulnerable.py": {
+      "bytes": 122,
+      "sha256": "a78e05332bdd14f10121424db4976d52a12f94991e2c3a7824ba49513580abf2"
+    },
+    "corpus/case_017/corrected.py": {
+      "bytes": 275,
+      "sha256": "f4491d0622473fbc9880a30e733d8dc51df4f97283ca5dfd9861fd2266c903ea"
+    },
+    "corpus/case_017/evaluator.py": {
+      "bytes": 872,
+      "sha256": "f5f8be3f0ef4f4f6f6975ac2cf41eabe6effb4d832b63faee6fcf0fd68d5e04f"
+    },
+    "corpus/case_017/manifest.json": {
+      "bytes": 790,
+      "sha256": "7d7de429fdab1d9cd6d5827307c1381d0e1472a23318759db4d5abc8550af361"
+    },
+    "corpus/case_017/requirements.txt": {
+      "bytes": 127,
+      "sha256": "d655eadc02485ebca1fc7cf83d8c5afae4e2b88b33c3699eba1783c22cddcb73"
+    },
+    "corpus/case_017/vulnerable.py": {
+      "bytes": 256,
+      "sha256": "2101c2b541771fd5ada86c24704ecfb061c08aeb7876bc039e6735c69b8a3e96"
+    },
+    "corpus/case_018/corrected.py": {
+      "bytes": 277,
+      "sha256": "f249e0a746f9e66f3ffc26ab471e81b125b681c69d95144830e795b765299e48"
+    },
+    "corpus/case_018/evaluator.py": {
+      "bytes": 876,
+      "sha256": "36f0c6d7732074b212b6562605e26ed64a059e4bd061b548326f1f05cc17fb1b"
+    },
+    "corpus/case_018/manifest.json": {
+      "bytes": 796,
+      "sha256": "0e11080332c5d660e89b63cad694d3375a2e27b94fed1b40791db308d5d23206"
+    },
+    "corpus/case_018/requirements.txt": {
+      "bytes": 129,
+      "sha256": "74b0ccd03428e5dc9477927e34c881604e1e386e9464a0e55693ca64d94c8090"
+    },
+    "corpus/case_018/vulnerable.py": {
+      "bytes": 258,
+      "sha256": "09759f17c1846de7e4aeea164caed0ea2f9a60d57f1acc145c04e3745269ac5b"
+    },
+    "corpus/case_019/corrected.py": {
+      "bytes": 276,
+      "sha256": "69419f6112bf5e7d0de6cfc33f301a73aee8f99938ce99015ab1ccc08b76f532"
+    },
+    "corpus/case_019/evaluator.py": {
+      "bytes": 874,
+      "sha256": "716ec0e1836546a75d0a994b6d4a3269b8016fd0460eadd1c646677ed500e34a"
+    },
+    "corpus/case_019/manifest.json": {
+      "bytes": 793,
+      "sha256": "149072ecc8aaa3c81dd6ae9fdf37d7f8d9293d4714604e9d946381b4baf49c18"
+    },
+    "corpus/case_019/requirements.txt": {
+      "bytes": 128,
+      "sha256": "83b1687c3ade61c8d6e9284292faf7132c78c97bfa88e5d8f6f6dd28deb69d3f"
+    },
+    "corpus/case_019/vulnerable.py": {
+      "bytes": 257,
+      "sha256": "fc9614140d37abd71e5a2ccc3709e144b9fe71208638d505c60d745924408b70"
+    },
+    "corpus/case_020/corrected.py": {
+      "bytes": 281,
+      "sha256": "992777243c297d3292ec70b88a3a2938a61f2ea8facfa038c8688dd41e36190d"
+    },
+    "corpus/case_020/evaluator.py": {
+      "bytes": 884,
+      "sha256": "c93854fed754697381a201d9643480cb74b213ad23d928132bc0d5f7f7c2892e"
+    },
+    "corpus/case_020/manifest.json": {
+      "bytes": 808,
+      "sha256": "45e5c605ab5c6cc1729a6b9e08d67776aec01f91deff561a9b002f20492aa2fc"
+    },
+    "corpus/case_020/requirements.txt": {
+      "bytes": 133,
+      "sha256": "c95517c68665c6fc1e21573e8d2f00890f95b9aa733138c03057c02b35e4e747"
+    },
+    "corpus/case_020/vulnerable.py": {
+      "bytes": 262,
+      "sha256": "3832415e9dfffe3c0eee37050455c58c4bd52a1f2f9375eba00c5b3e7e0c845e"
+    },
+    "corpus/case_021/corrected.py": {
+      "bytes": 305,
+      "sha256": "f5c2601c3fbeb422d2757b6e4296745bce97b0c786c0e72109902668bc3c5bad"
+    },
+    "corpus/case_021/evaluator.py": {
+      "bytes": 874,
+      "sha256": "7b92517dfe67d73b38382473d77022070bef19167d239ce32124c97ceaa64526"
+    },
+    "corpus/case_021/manifest.json": {
+      "bytes": 790,
+      "sha256": "d22de58bdf556eaa3aad66031b5bc011eb63ba9ff6244a1243dd654d503109df"
+    },
+    "corpus/case_021/requirements.txt": {
+      "bytes": 97,
+      "sha256": "5e4d0dba32a6f0ac566348414f5baa36114f66429f31e76428d9ad20fc69ecd8"
+    },
+    "corpus/case_021/vulnerable.py": {
+      "bytes": 257,
+      "sha256": "ee97f658c17e1b89eca608c5f6a3c880fc8ff1426322272bf9a71ef64a4aa9f5"
+    },
+    "corpus/case_022/corrected.py": {
+      "bytes": 307,
+      "sha256": "4b5e3bd2d688ad54a4cbda62fd34c1e0c1e9a696a21d3f3e133e37c9afaf3584"
+    },
+    "corpus/case_022/evaluator.py": {
+      "bytes": 878,
+      "sha256": "959cb27499247eac60652381a655beec911e9c1cb65c6c70b6d63be95772dd26"
+    },
+    "corpus/case_022/manifest.json": {
+      "bytes": 796,
+      "sha256": "0cccde1f20c4b156417d03ed97cf9765c7e88da01334f25c1a0798977b8736cb"
+    },
+    "corpus/case_022/requirements.txt": {
+      "bytes": 99,
+      "sha256": "9c9ec2f5bfa2c4deaa07a570699d492dd0e8234aa963c4ce9ccd67c92ef5157f"
+    },
+    "corpus/case_022/vulnerable.py": {
+      "bytes": 259,
+      "sha256": "d5aa0153e43e09cb434c5d542ab0ad75eb3e04923395292a6799ee4dde9a4cd8"
+    },
+    "corpus/case_023/corrected.py": {
+      "bytes": 306,
+      "sha256": "b8e0c282c4fd3db9a7fd3bf43ab245f43e226d6d1c45d09c7eae3598c82cb296"
+    },
+    "corpus/case_023/evaluator.py": {
+      "bytes": 876,
+      "sha256": "f8989a44de54e3c7d8e6d5e66055e4e975fcf2950d240b1c092f94ac88981d8a"
+    },
+    "corpus/case_023/manifest.json": {
+      "bytes": 793,
+      "sha256": "3a880174446353ee076832b9f17a7806f3bd55d371458dd0b33451e268780994"
+    },
+    "corpus/case_023/requirements.txt": {
+      "bytes": 98,
+      "sha256": "a0549d778e34afa3047fd441d9a1d1dbe12354e8db61de56e59016fe1c1de411"
+    },
+    "corpus/case_023/vulnerable.py": {
+      "bytes": 258,
+      "sha256": "fb2c0156eaf214f15d455f037e33399ed82d0d7326d3769d41ddfeb730e3d0cc"
+    },
+    "corpus/case_024/corrected.py": {
+      "bytes": 311,
+      "sha256": "315906b0ce03081bd2d68dbf7aac0eb4ac778517f59851b61d84dfda87a6e220"
+    },
+    "corpus/case_024/evaluator.py": {
+      "bytes": 886,
+      "sha256": "3657f89362b7df56589b987b679d81606e159f85aadbbc53086a30bfa2e25cd4"
+    },
+    "corpus/case_024/manifest.json": {
+      "bytes": 808,
+      "sha256": "a8757533f4fa058eb06820481512ca16594784d5a7647923bd32fb281dd2f72b"
+    },
+    "corpus/case_024/requirements.txt": {
+      "bytes": 103,
+      "sha256": "2c3f6adfe1dc9d1ab59b926a1462444a2f175ad8b9a66cc840f31bfb34944852"
+    },
+    "corpus/case_024/vulnerable.py": {
+      "bytes": 263,
+      "sha256": "51aece0295797fd704078af2fd783518ff11687cf35b85c252cc93e0cd5b0534"
+    },
+    "corpus/case_025/corrected.py": {
+      "bytes": 77,
+      "sha256": "47cd853ca67486c9db6d4a9b8156bf5891fe78bf0f465d0fac5ed38b236da371"
+    },
+    "corpus/case_025/evaluator.py": {
+      "bytes": 369,
+      "sha256": "c1a14ab9f4722846a9fff09250ad0f529e1f96b70bbb9ab7024be776b0cc1877"
+    },
+    "corpus/case_025/manifest.json": {
+      "bytes": 786,
+      "sha256": "38baff26493763b011ae31bf8bb2571dacb9d99546dd0332ecc200f9b7631c01"
+    },
+    "corpus/case_025/requirements.txt": {
+      "bytes": 103,
+      "sha256": "c8d43f4bc26a173863f1275aaf896dfe424dbdf03381d4b30ef329783d1d0dc1"
+    },
+    "corpus/case_025/vulnerable.py": {
+      "bytes": 81,
+      "sha256": "fec86fd9ae574a3cb223f2f6bb68e26fb785f594c42019be6724e9b65179945d"
+    },
+    "corpus/case_026/corrected.py": {
+      "bytes": 77,
+      "sha256": "746d55f60687ada646c06ea2bf36e4c61538206cd4e26c1e4b14d005bbc6e500"
+    },
+    "corpus/case_026/evaluator.py": {
+      "bytes": 369,
+      "sha256": "5d469426d3ba7a7af15de7a0cbeaa50c1d7b14fdf20ae021159dd0dab5dd3934"
+    },
+    "corpus/case_026/manifest.json": {
+      "bytes": 786,
+      "sha256": "2227f31b601c2f815b397a388ed646d6567e2dd96a7ff324286ed5f735a800ec"
+    },
+    "corpus/case_026/requirements.txt": {
+      "bytes": 103,
+      "sha256": "157d420b260325a6fc3e710f6b28e33cd68f5997091cfec51235a30a68b5223a"
+    },
+    "corpus/case_026/vulnerable.py": {
+      "bytes": 81,
+      "sha256": "d7bee621da01e6d9d6921d447d6b4118a2932a4ed86705d21a595f6b5d051261"
+    },
+    "corpus/case_027/corrected.py": {
+      "bytes": 80,
+      "sha256": "8963dfccbeb30c6d1456f8e19abc53a65a2f427c52dd4527370b71b30776f10e"
+    },
+    "corpus/case_027/evaluator.py": {
+      "bytes": 378,
+      "sha256": "98b3966c39eca8f33609975ef858c77185c1c6ed68dbd1fda3b03325a4c7155e"
+    },
+    "corpus/case_027/manifest.json": {
+      "bytes": 795,
+      "sha256": "8136492551717a0bd7ceeb5e90414f5e030b0a180b9e9e1c117ad32b0dbec369"
+    },
+    "corpus/case_027/requirements.txt": {
+      "bytes": 106,
+      "sha256": "a061db0de33a5ad71b4bcf89d7b7ae332f09fecdcec0044f63e29420a775c36e"
+    },
+    "corpus/case_027/vulnerable.py": {
+      "bytes": 84,
+      "sha256": "98cbeb74cb9dc03c8e4e794a69ea1db72107ed49ab6ffb807b8eeab9af6a0934"
+    },
+    "corpus/case_028/corrected.py": {
+      "bytes": 77,
+      "sha256": "13fd504a900a59853da01b8f765e86ad6ebafaf62909a5fdfb4aaa5baca944c1"
+    },
+    "corpus/case_028/evaluator.py": {
+      "bytes": 369,
+      "sha256": "d8e1837cefa1f451d2d0ce1bcdc9fd222e5f0f3336237c17633f9f4050eb4f96"
+    },
+    "corpus/case_028/manifest.json": {
+      "bytes": 786,
+      "sha256": "0434d7e7d70fc304e3c5128baab81d08585e6d32d7f71a61641f6209df3a95b1"
+    },
+    "corpus/case_028/requirements.txt": {
+      "bytes": 103,
+      "sha256": "2fd1134bea8c43bd17f90e0d0f7401c2c20fbd8cb8ce81442184f7353069351c"
+    },
+    "corpus/case_028/vulnerable.py": {
+      "bytes": 81,
+      "sha256": "5fcae9cfd617a97350ec92084a49fa8d57139036a7aca495b12225dfbd6b706d"
+    },
+    "corpus/case_029/corrected.py": {
+      "bytes": 77,
+      "sha256": "47cd853ca67486c9db6d4a9b8156bf5891fe78bf0f465d0fac5ed38b236da371"
+    },
+    "corpus/case_029/evaluator.py": {
+      "bytes": 365,
+      "sha256": "cb039df724192615fca647925f66c5c47241f617d2464007f91436f9aac301d7"
+    },
+    "corpus/case_029/manifest.json": {
+      "bytes": 786,
+      "sha256": "17ded671a71643d274311e79339ec8c11586c5a99081e48e572cdfcb3b433fd8"
+    },
+    "corpus/case_029/requirements.txt": {
+      "bytes": 109,
+      "sha256": "35bc444906355631ab60bef4d852716d0584b0860d1c1bbd114680b40ab9e14e"
+    },
+    "corpus/case_029/vulnerable.py": {
+      "bytes": 71,
+      "sha256": "26a3364337150dc01578f9030d586ce02ebc137663321ffa18f657a4954f971a"
+    },
+    "corpus/case_030/corrected.py": {
+      "bytes": 77,
+      "sha256": "746d55f60687ada646c06ea2bf36e4c61538206cd4e26c1e4b14d005bbc6e500"
+    },
+    "corpus/case_030/evaluator.py": {
+      "bytes": 365,
+      "sha256": "8826a2c462a9fc3e22bbcd89eac778ddf0407419691ff20186615c097e44e2b3"
+    },
+    "corpus/case_030/manifest.json": {
+      "bytes": 786,
+      "sha256": "89747dc83fa87363a38ac7dfc90794803e937a974bd500f9b08948f60607198d"
+    },
+    "corpus/case_030/requirements.txt": {
+      "bytes": 109,
+      "sha256": "25e55043794dc2b92fea5d10c89684a3164248d81307247eef82b58b355ebf59"
+    },
+    "corpus/case_030/vulnerable.py": {
+      "bytes": 71,
+      "sha256": "acd6ee42971f87d28c4c1004c1756cedd49b78e501cb04b712820d2ac284d3b6"
+    },
+    "corpus/case_031/corrected.py": {
+      "bytes": 80,
+      "sha256": "8963dfccbeb30c6d1456f8e19abc53a65a2f427c52dd4527370b71b30776f10e"
+    },
+    "corpus/case_031/evaluator.py": {
+      "bytes": 374,
+      "sha256": "48e0a83d1dc0a9c1510ed0faaedc44d6280ed419e71458a8d321c236ef8df4c6"
+    },
+    "corpus/case_031/manifest.json": {
+      "bytes": 795,
+      "sha256": "54df7d0a8d55d5aca37c2a41f31349a5f8414ec14cc0a6551e8e9cd3499ebd5b"
+    },
+    "corpus/case_031/requirements.txt": {
+      "bytes": 112,
+      "sha256": "13a03ee75936a7d13ced664bdab270509e18d72b0250c0c9f9a7e61e11a7b14f"
+    },
+    "corpus/case_031/vulnerable.py": {
+      "bytes": 74,
+      "sha256": "18770cc19f63971bf337f6e870a3d22ed18e2ce3e352033a9d671f6f173e6c8b"
+    },
+    "corpus/case_032/corrected.py": {
+      "bytes": 77,
+      "sha256": "13fd504a900a59853da01b8f765e86ad6ebafaf62909a5fdfb4aaa5baca944c1"
+    },
+    "corpus/case_032/evaluator.py": {
+      "bytes": 365,
+      "sha256": "e8697c30644d43a9d5a197f2f10da983d1b8aca940975b0ccf272ba5140178c6"
+    },
+    "corpus/case_032/manifest.json": {
+      "bytes": 786,
+      "sha256": "9a45db1a2665fd79dfa4bc2d89455d46130948ecb86d7f67f06e24b915dda5a2"
+    },
+    "corpus/case_032/requirements.txt": {
+      "bytes": 109,
+      "sha256": "52b55b5fd11f858f54f9b1a096b85e004e32c85aac027b19cf501f50cf3a664e"
+    },
+    "corpus/case_032/vulnerable.py": {
+      "bytes": 71,
+      "sha256": "50f56886e0955988d3b6fa41d1f4f76940166388d3735afb84dcb6d25f35b7ea"
+    },
+    "results/independent_pilot_1795988990417659400.jsonl": {
+      "bytes": 8038,
+      "sha256": "fd3f5a3591bc7bdccbcf33b37e0bfbc36282ee1544c0d1ca3943828d343b8c87"
+    },
+    "results/qwen_development_1795989395859144600.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/qwen_development_1795990102591107200.jsonl": {
+      "bytes": 70755,
+      "sha256": "bf193d761e8b6e0cdffdd95ebeddcd378a6f2ed1ee26e78a8953cd484f4d26ec"
+    },
+    "results/qwen_heldout_1796008057642287700.jsonl": {
+      "bytes": 178554,
+      "sha256": "2b2e0125150be3d4dd6a2d614a6f7ee55efdaecb31067b29624714acb357aeb3"
+    },
+    "results/qwen_heldout_1796008680438549000.jsonl": {
+      "bytes": 210073,
+      "sha256": "14f125e3a5d8b32e836750f261aee9511695e04d58d66405d520bed914bc770c"
+    },
+    "results/qwen_recovery_1796013992050246300.jsonl": {
+      "bytes": 2673,
+      "sha256": "be34b73bbdc1558a824f32040c416276e7fe8d5be30b7fb090579e694270797b"
+    }
+  },
+  "outputs": {
+    "attempts.csv": {
+      "rows": 229,
+      "sha256": "a9c77f4bb4728697867de7debfaf7738546d22f57685640bb9273a9d84e37ede"
+    },
+    "cells.csv": {
+      "rows": 128,
+      "sha256": "c397b866a04d8f4a1094dff7c090a8f4c0707cf1ae9f05729dd62bd623b7bb14"
+    },
+    "coverage.csv": {
+      "rows": 8,
+      "sha256": "eb7a0f8ec1f390f727cca99cab16de3b36a1a16d5a324caf79b8e9f86d2c03bd"
+    },
+    "effects.csv": {
+      "rows": 180,
+      "sha256": "51bfdefbeb551869d14ea8037853d59d2b0a69565e80d2a95648bd154b63e0e7"
+    },
+    "leave_one_group_out.csv": {
+      "rows": 144,
+      "sha256": "27ccbdcc1cf431fc07b551876b41d5d3363704eacb287097ee872d8bf50a6873"
+    },
+    "pairs.csv": {
+      "rows": 576,
+      "sha256": "be706bc9ff582c744a57e6eff32f06692893765153c366d8581aa281ff2c6416"
+    },
+    "performance.csv": {
+      "rows": 48,
+      "sha256": "532f16e7ac3aeeff49e3f922e749ca3e3be358637d24b719d10b173e2c19ed03"
+    },
+    "reliability.csv": {
+      "rows": 6,
+      "sha256": "16af242a444a8a584e2b26fcf44c8da935df61a7cf9ccdb215ea18a7015f8285"
+    }
+  },
+  "python_version": "3.12.10",
+  "reference_controls": {
+    "reference_control_results.txt": {
+      "expected": 40,
+      "total": 64
+    },
+    "reference_control_results_retry.txt": {
+      "expected": 64,
+      "total": 64
+    }
+  },
+  "scoring_scope": "offline_dev_and_heldout"
+}

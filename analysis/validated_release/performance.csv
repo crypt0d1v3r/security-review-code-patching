@@ -1,0 +1,5 @@
+dataset_id,split,condition,endpoint,planned,captured,scored,correct,missing,rate,lower_bound,upper_bound
+qwen,dev,absent,strict_detection,8,8,8,6,0,0.75,0.75,0.75
+qwen,dev,helpful,strict_detection,8,8,8,7,0,0.875,0.875,0.875
+qwen,dev,misleading,strict_detection,8,8,8,6,0,0.75,0.75,0.75
+qwen,dev,irrelevant,strict_detection,8,8,8,5,0,0.625,0.625,0.625

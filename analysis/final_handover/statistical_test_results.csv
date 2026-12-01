@@ -1,0 +1,4 @@
+dataset_id,split,endpoint,contrast,reference,groups,assignments,conditional_p,holm_p,status
+qwen,heldout,strict_detection,misleading,absent,6,64,0.5,,assumption_sensitivity_only
+qwen,heldout,strict_detection,helpful,absent,6,64,0.25,0.5,assumption_sensitivity_only
+qwen,heldout,strict_detection,irrelevant,absent,6,64,1.0,1.0,assumption_sensitivity_only

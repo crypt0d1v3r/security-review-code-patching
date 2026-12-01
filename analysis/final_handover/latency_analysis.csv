@@ -1,0 +1,7 @@
+dataset_id,split,source_role,status,attempts,total_source_attempts,attempt_share,latency_n,median_seconds,p95_seconds,max_seconds
+qwen,dev,development,response,32,32,1.0,32,29.686,69.04780000000001,78.566
+qwen,dev,pilot,response,4,4,1.0,4,21.0905,34.51555,36.727
+qwen,heldout,heldout_failed,transport_failure,96,96,1.0,96,2.043,2.05825,2.073
+qwen,heldout,heldout_recovery,response,1,1,1.0,1,127.36,,127.36
+qwen,heldout,heldout_retry,response,95,96,0.9895833333333334,95,32.728,135.5479,193.372
+qwen,heldout,heldout_retry,transport_failure,1,96,0.010416666666666666,1,300.032,,300.032

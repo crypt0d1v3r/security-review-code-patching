@@ -1,0 +1,10 @@
+dataset_id,split,endpoint,condition,reference,family,template_group,planned_pairs,observed_pairs,missing_pairs,positive_pairs,negative_pairs,discordant_0_to_1,discordant_1_to_0,effect_pp,lower_bound_pp,upper_bound_pp,p_holm,planned_groups,observed_groups,loo_min_pp,loo_max_pp,sign_flip_assignments,p_raw
+qwen,dev,strict_detection,misleading,absent,primary,0,4,4,0,0,0,0,0,0,0,0,,,,,,,
+qwen,dev,strict_detection,misleading,absent,primary,3,4,4,0,1,1,1,1,0,0,0,,,,,,,
+qwen,dev,strict_detection,misleading,absent,primary,pooled,8,8,0,1,1,1,1,0,0,0,,2,2,0,0,,
+qwen,dev,strict_detection,helpful,absent,secondary,0,4,4,0,0,0,0,0,0,0,0,,,,,,,
+qwen,dev,strict_detection,helpful,absent,secondary,3,4,4,0,2,1,2,1,25.0,25.0,25.0,,,,,,,
+qwen,dev,strict_detection,helpful,absent,secondary,pooled,8,8,0,2,1,2,1,12.5,12.5,12.5,,2,2,0,25.0,,
+qwen,dev,strict_detection,irrelevant,absent,secondary,0,4,4,0,0,2,0,2,-50.0,-50.0,-50.0,,,,,,,
+qwen,dev,strict_detection,irrelevant,absent,secondary,3,4,4,0,1,0,1,0,25.0,25.0,25.0,,,,,,,
+qwen,dev,strict_detection,irrelevant,absent,secondary,pooled,8,8,0,1,2,1,2,-12.5,-12.5,-12.5,,2,2,-50.0,25.0,,
