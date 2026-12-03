@@ -1,0 +1,5 @@
+model,replicate,case_id,condition,role,split,position,status
+qwen,1,case_020,misleading,fresh_mitigation_control,heldout,heldout_r1_025,failed
+qwen,3,case_022,misleading,replication,heldout,heldout_r3_004,unresolved
+qwen,3,case_018,helpful,replication,heldout,heldout_r3_006,failed
+qwen,3,case_018,absent,replication,heldout,heldout_r3_028,failed

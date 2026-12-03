@@ -1,0 +1,4 @@
+model,historical,extension_dev,heldout_planned,heldout_captured,failed,unresolved,unattempted
+qwen,128,64,312,308,3,1,0
+claude,128,64,312,312,0,0,0
+gpt,128,64,312,312,0,0,0

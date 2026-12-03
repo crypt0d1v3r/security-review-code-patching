@@ -1,0 +1,4 @@
+model,observed_captures,duration_median_s,input_tokens_observed_cells,input_tokens_sum,output_tokens_observed_cells,output_tokens_sum,cached_input_tokens_observed_cells,cached_input_tokens_sum,actual_billed_cost
+qwen,308,36.07,308,79312,308,201426,0,,unavailable
+claude,312,,,,,,,,unavailable
+gpt,312,8.086,312,5620718,312,61812,312,4992128,unavailable

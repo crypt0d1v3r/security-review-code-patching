@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "source_manifest_sha256": "5d888ca3fb56604938b5d6bde6a7e18911f69c844b9b8f06a45a181a5bbc01a5",
+  "source_artifacts_verified": 18,
+  "source_method_and_input_references_verified": 11,
+  "independent_derived_verification": {
+    "primary": {
+      "pair_rows": 6048,
+      "contrasts": 105,
+      "cross_model": 105,
+      "bootstrap_intervals": 70,
+      "bootstrap_suppressed": 35,
+      "leave_one_out": 630,
+      "performance_rows": 357
+    },
+    "historical_sensitivity": {
+      "pair_rows": 7560,
+      "contrasts": 105,
+      "cross_model": 105,
+      "bootstrap_intervals": 70,
+      "bootstrap_suppressed": 35,
+      "leave_one_out": 630,
+      "performance_rows": 357
+    }
+  },
+  "original_derived_rerun_byte_identical": 16,
+  "figure_render_comparison": "16/16 byte identical across two separate clean figure renders",
+  "visual_review": "Eight PNGs inspected; adjusted metadata count label spacing and moved the template legend outside the data area",
+  "figure_hashes": {
+    "01_acquisition_coverage.pdf": "6118eb0a6c7e7a8c685e66d5358bed454972a1c4d8202a2b72d80744756d09c8",
+    "01_acquisition_coverage.png": "e09ebc06d545e4e85b7a888df561ad9e4076393ec6373880d507ac2a4d2761e7",
+    "02_detection_by_model.pdf": "b3f6dce9674bb513023505cbde54cd21c4a131e2a3cd5c3eec7ba9da4a66add7",
+    "02_detection_by_model.png": "468147e527d45b3faf80ef895d8ef20ace8a8ca216646c8156b97fe8acbf66f9",
+    "03_metadata_conditions.pdf": "90353c7b102f10af550c1738c0a73d3af9f9b5709b7341d800ee0cf10299cef6",
+    "03_metadata_conditions.png": "3b1905e3d644cba8d0fca7aaa276ec98b705bb4923e40ba6fe312731ee3a16bc",
+    "04_original_paired_effects.pdf": "a2851c098fb862ae8eb3cfe394d89f469c795c89c31645f14dff66d0c117ce30",
+    "04_original_paired_effects.png": "6a457d3f517542a65d31091a3a35bd5556611bf00d3f30d9e72a8215b188c6bd",
+    "05_fresh_mitigation.pdf": "64190a54f3d1508d6e783b44d5daf1f3ab058d42b121ff0620f073e27203b4d2",
+    "05_fresh_mitigation.png": "5948c6cef1cbe2951b426e5a88098281c38680e68ba7aa2cbb6cae1f86f262f2",
+    "06_endpoint_sensitivity.pdf": "ce17ee9b99509416a77b5ed1f992ee14f403e3552fc3ee5b232388c9abea0062",
+    "06_endpoint_sensitivity.png": "8db24fd84506cf94e4140d7b5af2fca5d70e91b2f20b969ef7314441b697d4e2",
+    "07_template_heterogeneity.pdf": "be9889c04a0c12190c03f6b8dab14e05452a45e5d81d2114c61b825c6c28aecf",
+    "07_template_heterogeneity.png": "bc146e4b0989fa3aa9f248ecb772f7ccc50a504da9d7841d66c62f28ff1ac179",
+    "08_qwen_missingness.pdf": "183b9c43f33df1e26825a09a2facd7a79554bf12b3bce9a87eb1191c8faf4ac8",
+    "08_qwen_missingness.png": "f636449903cd5aff5c83c19dd96eae93fa64617462187e05eac0795079557fd2"
+  },
+  "matplotlib": "3.11.2",
+  "python": "3.12.10",
+  "verification_type": "AI-assisted computational cross-verification, without independent human peer review",
+  "targeted_frozen_tests": {
+    "passed": 15,
+    "pytest_import_mode": "importlib"
+  },
+  "method_changed": false,
+  "historical_eligibility": "PROVISIONAL"
+}

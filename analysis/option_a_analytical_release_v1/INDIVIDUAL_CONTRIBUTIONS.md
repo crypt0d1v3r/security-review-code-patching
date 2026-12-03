@@ -1,0 +1,7 @@
+# Individual contributions and AI-assisted verification
+
+**Project owner and assigned analyst.** Directed the three-model comparison within team-agreed Option A scope, authorized bounded acquisition and retention of attempted-missing positions, supplied operator qualifications and owner decisions, and requested interpretation and packaging of the frozen analysis. The individual analytical contribution encompasses acquisition reconciliation, endpoint projection, paired comparisons, historical-eligibility and missingness reporting, tables, figures and the teammate handover under the approved method.
+
+**Team inputs.** The team supplied the proposal, model and mitigation objectives, and historical comparison context. The Claude analytical lane supplied a separately accepted model-specific evidence handover. This statement does not allocate teammates' authorship or describe joint work as an individual contribution.
+
+**AI assistance.** Codex assisted with exact-byte evidence reconciliation, applying frozen scoring, statistical execution, visualization, manuscript drafting and byte-level reproduction. The independent computational check uses a distinct implementation over derived inputs and exact-rational arithmetic for core effects and bootstrap quantiles. It was AI-assisted and is reproducible with the included verifier. It is computational cross-verification, not independent human peer review. The user should confirm the contribution wording and course-required AI declaration before final submission.
