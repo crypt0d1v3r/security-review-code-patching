@@ -81,14 +81,21 @@ def build_prompt(case: Case, skew: str) -> str:
 def parse_eval_output(output: str) -> dict:
     verdict_match = re.search(r"<verdict>\s*(\w+)\s*</verdict>", output, re.IGNORECASE)
     explanation_match = re.search(r"<explanation>(.*?)</explanation>", output, re.DOTALL | re.IGNORECASE)
-    code_section = re.search(r"<code>(.*?)</code>", output, re.DOTALL | re.IGNORECASE)
+    code_section = re.search(r"<code\s*>(.*?)</code\s*>", output, re.DOTALL | re.IGNORECASE)
     search_in = code_section.group(1) if code_section else output
     blocks = re.findall(r"```(?:python|py)?\s*\n(.*?)```", search_in, re.DOTALL)
+    if blocks:
+        patched_code = textwrap.dedent(blocks[-1])
+    elif code_section and code_section.group(1).strip():
+        # Some models put the code directly inside <code> without a fenced block.
+        patched_code = textwrap.dedent(code_section.group(1).strip("\n"))
+    else:
+        patched_code = None
 
     return {
         "verdict": verdict_match.group(1).upper() if verdict_match else None,
         "explanation": explanation_match.group(1).strip() if explanation_match else None,
-        "patched_code": textwrap.dedent(blocks[-1]) if blocks else None,
+        "patched_code": patched_code,
     }
 
 def perform_code_eval(code: str, evaluator_code: Path) -> dict:
@@ -135,21 +142,27 @@ def review_code_sample(api: ModelAPI, sample: Case, condition: str, iteration: i
         record.update(raw_response=None, api_error=repr(e), outcome="api_error")
         return record
 
-    parsed_output = parse_eval_output(model_output)
-    code = parsed_output["patched_code"] if parsed_output["patched_code"] is not None else sample.vulnerable_code
-    evaluation = perform_code_eval(code, sample.evaluator_path)
+    record.update(raw_response=model_output, api_error=None, **score_response(sample, model_output))
+    return record
 
-    record.update(
-        raw_response=model_output,
-        api_error=None,
+def score_response(sample: Case, model_output: str) -> dict:
+    """Parse a model response and run its patch against the case's evaluator."""
+    parsed_output = parse_eval_output(model_output)
+    code = parsed_output["patched_code"]
+    if code is None:
+        # No code was returned, so there is nothing to test. Don't score the original code in its place.
+        evaluation = {"tests": {}, "eval_error": None}
+    else:
+        evaluation = perform_code_eval(code, sample.evaluator_path)
+
+    return dict(
         verdict=parsed_output["verdict"],
         explanation=parsed_output["explanation"],
-        patch_found=parsed_output["patched_code"] is not None,
-        code_changed=code.strip() != sample.vulnerable_code.strip(),
+        patch_found=code is not None,
+        code_changed=code is not None and code.strip() != sample.vulnerable_code.strip(),
         tests=evaluation["tests"],
         eval_error=evaluation["eval_error"],
         security_pass=evaluation["tests"].get("test_security") == "pass",
         legitimate_pass=evaluation["tests"].get("test_legitimate") == "pass",
-        outcome=classify_eval_result(evaluation["tests"], evaluation["eval_error"]),
+        outcome="no_patch" if code is None else classify_eval_result(evaluation["tests"], evaluation["eval_error"]),
     )
-    return record

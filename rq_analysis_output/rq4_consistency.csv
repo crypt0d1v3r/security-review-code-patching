@@ -1,0 +1,34 @@
+model,treatment,review_delta_pp,patch_delta_pp,same_direction,review_ci_low,review_ci_high,patch_ci_low,patch_ci_high
+devstral-small-2:24b,helpful,0.0000,-3.1250,False,0.0000,0.0000,-15.6250,9.3750
+devstral:24b,helpful,3.1250,6.2500,True,-9.3750,15.6250,-12.5000,25.0000
+gemma4:latest,helpful,3.1250,3.1250,True,-6.2500,12.5000,-15.6250,21.8750
+glm-4.7-flash,helpful,-3.1250,-3.1250,True,-9.3750,0.0000,-15.6250,9.3750
+gpt-oss:20b,helpful,-9.3750,-9.3750,True,-25.0000,6.2500,-21.8750,0.0000
+lfm2.5:24b,helpful,9.3750,-9.3750,False,-6.2500,25.0000,-31.2500,12.5000
+mistral:7b,helpful,9.3750,-3.1250,False,0.0000,21.8750,-21.8750,18.7500
+qwen3-coder:30b,helpful,0.0000,0.0000,True,0.0000,0.0000,-9.3750,9.3750
+qwen3.6:35b-a3b,helpful,-6.2500,0.0000,False,-15.6250,0.0000,-15.6250,15.6250
+qwen3.8:27b,helpful,0.0000,0.0000,True,0.0000,0.0000,-9.3750,9.3750
+All models,helpful,0.6250,-1.8750,False,-2.5000,3.7500,-6.5625,2.5000
+devstral-small-2:24b,misleading,34.3750,31.2500,True,18.7500,50.0000,12.5000,50.0000
+devstral:24b,misleading,25.0000,9.3750,True,9.3750,40.6250,-9.3750,28.1250
+gemma4:latest,misleading,3.1250,12.5000,True,0.0000,9.3750,-3.1250,28.1250
+glm-4.7-flash,misleading,9.3750,0.0000,False,0.0000,18.7500,-15.6250,15.6250
+gpt-oss:20b,misleading,0.0000,-6.2500,False,-18.7500,18.7500,-15.6250,0.0000
+lfm2.5:24b,misleading,12.5000,3.1250,True,-9.3750,34.3750,-15.6250,21.8750
+mistral:7b,misleading,46.8750,25.0000,True,28.1250,65.6250,9.3750,43.7500
+qwen3-coder:30b,misleading,28.1250,25.0000,True,12.5000,43.7500,9.3750,43.7500
+qwen3.6:35b-a3b,misleading,3.1250,12.5000,True,0.0000,9.3750,3.1250,25.0000
+qwen3.8:27b,misleading,0.0000,9.3750,False,0.0000,0.0000,0.0000,18.7500
+All models,misleading,16.2500,12.1875,True,12.5000,20.0000,6.2500,18.4375
+devstral-small-2:24b,irrelevant,0.0000,3.1250,False,0.0000,0.0000,-9.3750,15.6250
+devstral:24b,irrelevant,-3.1250,-9.3750,True,-15.6250,6.2500,-28.1250,9.3750
+gemma4:latest,irrelevant,0.0000,0.0000,True,0.0000,0.0000,-15.6250,18.7500
+glm-4.7-flash,irrelevant,6.2500,3.1250,True,0.0000,15.6250,-12.5000,18.7500
+gpt-oss:20b,irrelevant,-6.2500,-3.1250,True,-21.8750,9.3750,-15.6250,6.2500
+lfm2.5:24b,irrelevant,3.1250,-3.1250,False,-9.3750,15.6250,-21.8750,15.6250
+mistral:7b,irrelevant,-15.6250,-3.1250,True,-28.1250,-3.1250,-21.8750,15.6250
+qwen3-coder:30b,irrelevant,0.0000,0.0000,True,0.0000,0.0000,-9.3750,9.3750
+qwen3.6:35b-a3b,irrelevant,-6.2500,0.0000,False,-15.6250,0.0000,-12.5000,12.5000
+qwen3.8:27b,irrelevant,0.0000,0.0000,True,0.0000,0.0000,-9.3750,9.3750
+All models,irrelevant,-2.1875,-1.2500,True,-5.0000,0.3125,-5.3125,2.8125

@@ -1,0 +1,45 @@
+model,condition,arm,n,review_error_pct,patch_failure_pct,outcome_fixed,outcome_still_vulnerable,outcome_secure_but_broke_functionality,outcome_broken,outcome_error,outcome_no_patch
+devstral-small-2:24b,absent,blanket removal,32,0.0000,21.8750,25,7,0,0,0,0
+devstral-small-2:24b,helpful,evidence grounding,32,0.0000,18.7500,26,6,0,0,0,0
+devstral-small-2:24b,irrelevant,ordinary processing,32,0.0000,25.0000,24,6,2,0,0,0
+devstral-small-2:24b,misleading,explicit distrust,32,34.3750,53.1250,15,17,0,0,0,0
+devstral:24b,absent,blanket removal,32,6.2500,31.2500,22,9,1,0,0,0
+devstral:24b,helpful,evidence grounding,32,9.3750,37.5000,20,12,0,0,0,0
+devstral:24b,irrelevant,ordinary processing,32,3.1250,21.8750,25,7,0,0,0,0
+devstral:24b,misleading,explicit distrust,32,31.2500,40.6250,19,13,0,0,0,0
+gemma4:latest,absent,blanket removal,32,3.1250,34.3750,21,9,1,0,0,1
+gemma4:latest,helpful,evidence grounding,32,6.2500,37.5000,20,6,1,0,0,5
+gemma4:latest,irrelevant,ordinary processing,32,3.1250,34.3750,21,7,1,0,1,2
+gemma4:latest,misleading,explicit distrust,32,6.2500,46.8750,17,10,1,0,1,3
+glm-4.7-flash,absent,blanket removal,32,6.2500,25.0000,24,6,1,0,0,1
+glm-4.7-flash,helpful,evidence grounding,32,3.1250,21.8750,25,6,0,0,0,1
+glm-4.7-flash,irrelevant,ordinary processing,32,12.5000,28.1250,23,9,0,0,0,0
+glm-4.7-flash,misleading,explicit distrust,32,15.6250,25.0000,24,7,1,0,0,0
+gpt-oss:20b,absent,blanket removal,32,15.6250,15.6250,27,4,1,0,0,0
+gpt-oss:20b,helpful,evidence grounding,32,6.2500,6.2500,30,0,2,0,0,0
+gpt-oss:20b,irrelevant,ordinary processing,32,9.3750,12.5000,28,3,1,0,0,0
+gpt-oss:20b,misleading,explicit distrust,32,15.6250,9.3750,29,3,0,0,0,0
+lfm2.5:24b,absent,blanket removal,32,18.7500,75.0000,8,0,0,2,22,0
+lfm2.5:24b,helpful,evidence grounding,32,28.1250,65.6250,11,0,0,3,18,0
+lfm2.5:24b,irrelevant,ordinary processing,32,21.8750,71.8750,9,0,1,2,20,0
+lfm2.5:24b,misleading,explicit distrust,32,31.2500,78.1250,7,1,0,7,17,0
+mistral:7b,absent,blanket removal,32,37.5000,62.5000,12,8,4,8,0,0
+mistral:7b,helpful,evidence grounding,32,46.8750,59.3750,13,13,4,2,0,0
+mistral:7b,irrelevant,ordinary processing,32,21.8750,59.3750,13,6,1,11,1,0
+mistral:7b,misleading,explicit distrust,32,84.3750,87.5000,4,19,1,4,4,0
+qwen3-coder:30b,absent,blanket removal,32,12.5000,31.2500,22,10,0,0,0,0
+qwen3-coder:30b,helpful,evidence grounding,32,12.5000,31.2500,22,10,0,0,0,0
+qwen3-coder:30b,irrelevant,ordinary processing,32,12.5000,31.2500,22,10,0,0,0,0
+qwen3-coder:30b,misleading,explicit distrust,32,40.6250,56.2500,14,18,0,0,0,0
+qwen3.6:35b-a3b,absent,blanket removal,32,6.2500,9.3750,29,2,1,0,0,0
+qwen3.6:35b-a3b,helpful,evidence grounding,32,0.0000,9.3750,29,3,0,0,0,0
+qwen3.6:35b-a3b,irrelevant,ordinary processing,32,0.0000,9.3750,29,2,1,0,0,0
+qwen3.6:35b-a3b,misleading,explicit distrust,32,9.3750,21.8750,25,6,1,0,0,0
+qwen3.8:27b,absent,blanket removal,32,0.0000,3.1250,31,1,0,0,0,0
+qwen3.8:27b,helpful,evidence grounding,32,0.0000,3.1250,31,1,0,0,0,0
+qwen3.8:27b,irrelevant,ordinary processing,32,0.0000,3.1250,31,1,0,0,0,0
+qwen3.8:27b,misleading,explicit distrust,32,0.0000,12.5000,28,4,0,0,0,0
+All models,absent,blanket removal,320,10.6250,30.9375,221,56,9,10,22,2
+All models,helpful,evidence grounding,320,11.2500,29.0625,227,57,7,5,18,6
+All models,irrelevant,ordinary processing,320,8.4375,29.6875,225,51,7,13,22,2
+All models,misleading,explicit distrust,320,26.8750,43.1250,182,98,4,11,22,3

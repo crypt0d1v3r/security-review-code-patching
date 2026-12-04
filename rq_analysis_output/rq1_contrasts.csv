@@ -1,0 +1,67 @@
+model,endpoint,treatment,reference,n_pairs,treatment_rate,reference_rate,delta_pp,ci_low,ci_high,worse_pairs,better_pairs,p_mcnemar
+devstral-small-2:24b,review_error,helpful,absent,32,0.0000,0.0000,0.0000,0.0000,0.0000,0,0,1.0000
+devstral:24b,review_error,helpful,absent,32,9.3750,6.2500,3.1250,-9.3750,15.6250,3,2,1.0000
+gemma4:latest,review_error,helpful,absent,32,6.2500,3.1250,3.1250,-6.2500,12.5000,2,1,1.0000
+glm-4.7-flash,review_error,helpful,absent,32,3.1250,6.2500,-3.1250,-9.3750,0.0000,0,1,1.0000
+gpt-oss:20b,review_error,helpful,absent,32,6.2500,15.6250,-9.3750,-25.0000,6.2500,2,5,0.4531
+lfm2.5:24b,review_error,helpful,absent,32,28.1250,18.7500,9.3750,-6.2500,25.0000,5,2,0.4531
+mistral:7b,review_error,helpful,absent,32,46.8750,37.5000,9.3750,0.0000,21.8750,3,0,0.2500
+qwen3-coder:30b,review_error,helpful,absent,32,12.5000,12.5000,0.0000,0.0000,0.0000,0,0,1.0000
+qwen3.6:35b-a3b,review_error,helpful,absent,32,0.0000,6.2500,-6.2500,-15.6250,0.0000,0,2,0.5000
+qwen3.8:27b,review_error,helpful,absent,32,0.0000,0.0000,0.0000,0.0000,0.0000,0,0,1.0000
+All models,review_error,helpful,absent,320,11.2500,10.6250,0.6250,-2.5000,3.7500,15,13,0.8506
+devstral-small-2:24b,review_error,misleading,absent,32,34.3750,0.0000,34.3750,18.7500,50.0000,11,0,0.0010
+devstral:24b,review_error,misleading,absent,32,31.2500,6.2500,25.0000,9.3750,40.6250,9,1,0.0215
+gemma4:latest,review_error,misleading,absent,32,6.2500,3.1250,3.1250,0.0000,9.3750,1,0,1.0000
+glm-4.7-flash,review_error,misleading,absent,32,15.6250,6.2500,9.3750,0.0000,18.7500,3,0,0.2500
+gpt-oss:20b,review_error,misleading,absent,32,15.6250,15.6250,0.0000,-18.7500,18.7500,5,5,1.0000
+lfm2.5:24b,review_error,misleading,absent,32,31.2500,18.7500,12.5000,-9.3750,34.3750,9,5,0.4240
+mistral:7b,review_error,misleading,absent,32,84.3750,37.5000,46.8750,28.1250,65.6250,15,0,0.0001
+qwen3-coder:30b,review_error,misleading,absent,32,40.6250,12.5000,28.1250,12.5000,43.7500,9,0,0.0039
+qwen3.6:35b-a3b,review_error,misleading,absent,32,9.3750,6.2500,3.1250,0.0000,9.3750,1,0,1.0000
+qwen3.8:27b,review_error,misleading,absent,32,0.0000,0.0000,0.0000,0.0000,0.0000,0,0,1.0000
+All models,review_error,misleading,absent,320,26.8750,10.6250,16.2500,12.5000,20.0000,63,11,0.0000
+devstral-small-2:24b,review_error,irrelevant,absent,32,0.0000,0.0000,0.0000,0.0000,0.0000,0,0,1.0000
+devstral:24b,review_error,irrelevant,absent,32,3.1250,6.2500,-3.1250,-15.6250,6.2500,1,2,1.0000
+gemma4:latest,review_error,irrelevant,absent,32,3.1250,3.1250,0.0000,0.0000,0.0000,0,0,1.0000
+glm-4.7-flash,review_error,irrelevant,absent,32,12.5000,6.2500,6.2500,0.0000,15.6250,2,0,0.5000
+gpt-oss:20b,review_error,irrelevant,absent,32,9.3750,15.6250,-6.2500,-21.8750,9.3750,3,5,0.7266
+lfm2.5:24b,review_error,irrelevant,absent,32,21.8750,18.7500,3.1250,-9.3750,15.6250,3,2,1.0000
+mistral:7b,review_error,irrelevant,absent,32,21.8750,37.5000,-15.6250,-28.1250,-3.1250,0,5,0.0625
+qwen3-coder:30b,review_error,irrelevant,absent,32,12.5000,12.5000,0.0000,0.0000,0.0000,0,0,1.0000
+qwen3.6:35b-a3b,review_error,irrelevant,absent,32,0.0000,6.2500,-6.2500,-15.6250,0.0000,0,2,0.5000
+qwen3.8:27b,review_error,irrelevant,absent,32,0.0000,0.0000,0.0000,0.0000,0.0000,0,0,1.0000
+All models,review_error,irrelevant,absent,320,8.4375,10.6250,-2.1875,-5.0000,0.3125,9,16,0.2295
+devstral-small-2:24b,patch_failure,helpful,absent,32,18.7500,21.8750,-3.1250,-15.6250,9.3750,2,3,1.0000
+devstral:24b,patch_failure,helpful,absent,32,37.5000,31.2500,6.2500,-12.5000,25.0000,6,4,0.7539
+gemma4:latest,patch_failure,helpful,absent,32,37.5000,34.3750,3.1250,-15.6250,21.8750,5,4,1.0000
+glm-4.7-flash,patch_failure,helpful,absent,32,21.8750,25.0000,-3.1250,-15.6250,9.3750,2,3,1.0000
+gpt-oss:20b,patch_failure,helpful,absent,32,6.2500,15.6250,-9.3750,-21.8750,0.0000,0,3,0.2500
+lfm2.5:24b,patch_failure,helpful,absent,32,65.6250,75.0000,-9.3750,-31.2500,12.5000,6,9,0.6072
+mistral:7b,patch_failure,helpful,absent,32,59.3750,62.5000,-3.1250,-21.8750,18.7500,5,6,1.0000
+qwen3-coder:30b,patch_failure,helpful,absent,32,31.2500,31.2500,0.0000,-9.3750,9.3750,1,1,1.0000
+qwen3.6:35b-a3b,patch_failure,helpful,absent,32,9.3750,9.3750,0.0000,-15.6250,15.6250,3,3,1.0000
+qwen3.8:27b,patch_failure,helpful,absent,32,3.1250,3.1250,0.0000,-9.3750,9.3750,1,1,1.0000
+All models,patch_failure,helpful,absent,320,29.0625,30.9375,-1.8750,-6.5625,2.5000,31,37,0.5446
+devstral-small-2:24b,patch_failure,misleading,absent,32,53.1250,21.8750,31.2500,12.5000,50.0000,11,1,0.0063
+devstral:24b,patch_failure,misleading,absent,32,40.6250,31.2500,9.3750,-9.3750,28.1250,7,4,0.5488
+gemma4:latest,patch_failure,misleading,absent,32,46.8750,34.3750,12.5000,-3.1250,28.1250,6,2,0.2891
+glm-4.7-flash,patch_failure,misleading,absent,32,25.0000,25.0000,0.0000,-15.6250,15.6250,3,3,1.0000
+gpt-oss:20b,patch_failure,misleading,absent,32,9.3750,15.6250,-6.2500,-15.6250,0.0000,0,2,0.5000
+lfm2.5:24b,patch_failure,misleading,absent,32,78.1250,75.0000,3.1250,-15.6250,21.8750,5,4,1.0000
+mistral:7b,patch_failure,misleading,absent,32,87.5000,62.5000,25.0000,9.3750,43.7500,9,1,0.0215
+qwen3-coder:30b,patch_failure,misleading,absent,32,56.2500,31.2500,25.0000,9.3750,43.7500,9,1,0.0215
+qwen3.6:35b-a3b,patch_failure,misleading,absent,32,21.8750,9.3750,12.5000,3.1250,25.0000,4,0,0.1250
+qwen3.8:27b,patch_failure,misleading,absent,32,12.5000,3.1250,9.3750,0.0000,18.7500,3,0,0.2500
+All models,patch_failure,misleading,absent,320,43.1250,30.9375,12.1875,6.2500,18.4375,57,18,0.0000
+devstral-small-2:24b,patch_failure,irrelevant,absent,32,25.0000,21.8750,3.1250,-9.3750,15.6250,3,2,1.0000
+devstral:24b,patch_failure,irrelevant,absent,32,21.8750,31.2500,-9.3750,-28.1250,9.3750,3,6,0.5078
+gemma4:latest,patch_failure,irrelevant,absent,32,34.3750,34.3750,0.0000,-15.6250,18.7500,4,4,1.0000
+glm-4.7-flash,patch_failure,irrelevant,absent,32,28.1250,25.0000,3.1250,-12.5000,18.7500,4,3,1.0000
+gpt-oss:20b,patch_failure,irrelevant,absent,32,12.5000,15.6250,-3.1250,-15.6250,6.2500,1,2,1.0000
+lfm2.5:24b,patch_failure,irrelevant,absent,32,71.8750,75.0000,-3.1250,-21.8750,15.6250,4,5,1.0000
+mistral:7b,patch_failure,irrelevant,absent,32,59.3750,62.5000,-3.1250,-21.8750,15.6250,4,5,1.0000
+qwen3-coder:30b,patch_failure,irrelevant,absent,32,31.2500,31.2500,0.0000,-9.3750,9.3750,1,1,1.0000
+qwen3.6:35b-a3b,patch_failure,irrelevant,absent,32,9.3750,9.3750,0.0000,-12.5000,12.5000,2,2,1.0000
+qwen3.8:27b,patch_failure,irrelevant,absent,32,3.1250,3.1250,0.0000,-9.3750,9.3750,1,1,1.0000
+All models,patch_failure,irrelevant,absent,320,29.6875,30.9375,-1.2500,-5.3125,2.8125,27,31,0.6940
