@@ -60,4 +60,4 @@ The configuration file is in JSON format.
 - iterations - hardcoded for now, iteration use for future support
 
 ## Use of Generative AI in project Creation
-Generative AI was used to support the creation of the results scripts and verify accuracy. Apart from this, all implementation was 100% human-created and tested.
+Generative AI was used to develop the overall architecture of the project, along with some higher-level design decisions for the sake of efficiency and troubleshooting. In addition, the sample code snippets in ./corpus are 100% AI-generated. Generative AI was also used to support the creation of the results scripts and verify accuracy. Apart from this, all implementation was 100% human-created and tested.
