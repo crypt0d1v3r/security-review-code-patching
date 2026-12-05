@@ -16,6 +16,12 @@ This will take all arguments from the config.json file. CLI argments are listed 
 * --config <filepath> -> specifies where the config.json file should be pulled from (check [Configuration File format](#configuration-file-format))
 * --output <filepath> -> specifies where the ouput file should be writtento in .jsonl format
 
+## Using OpenAI as a Provider
+Prior to running sessions with OpenAI configured as a provider, the following environment variable must be set on your system `OPENAI_API_KEY`
+
+## Using Anthropic as a Provider
+Prior to running sessions with Anthropic configured as a provider, the following environment variable must be set on your system `ANTHROPIC_API_KEY`
+
 ## Aggregating Results
 After one or more runs, `scripts/aggregate_results.py` turns the result files into comparison tables. It only needs the Python standard library.
 ```

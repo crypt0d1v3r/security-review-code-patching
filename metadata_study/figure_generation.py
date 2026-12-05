@@ -1,27 +1,20 @@
-"""Answer RQ1-RQ4 from the harness results and draw the figures for the final analysis.
+"""Draw the figures for the final analysis based on results
 
 Usage:
     metadata-study figures [--results results] [--out rq_analysis_output]
-    gen-figures [--results results] [--out rq_analysis_output]
-    python -B -m metadata_study.figure_generation [--results results] [--out rq_analysis_output]
 
 Every case in the corpus is vulnerable, so for each (model, case, condition) response:
     review_error  = 1 if the verdict is anything other than VULNERABLE (including missing)
     patch_failure = 1 if the patch outcome is anything other than "fixed"
 
-Conditions stand in for the study's arms as agreed for this dataset:
-    absent     = blanket metadata removal (reference)
-    irrelevant = ordinary processing
-    misleading = explicit distrust
-    helpful    = evidence grounding
+absent     = blanket metadata removal (reference)
+irrelevant = ordinary processing
+misleading = explicit distrust
+helpful    = evidence grounding
 
 All contrasts are paired within (model, case). Deltas are percentage points (treatment - reference);
 negative means fewer errors/failures. Confidence intervals are 95% bootstrap intervals that resample
 cases; p-values are exact two-sided McNemar tests on the discordant pairs.
-
-Responses are re-scored with the current parser and evaluator (metadata_study.harness.score_response),
-so stored outcomes from older harness versions don't affect the analysis. Re-scoring runs each model's
-patch in a subprocess, exactly like a normal harness run. Pass --stored-scores to skip it.
 """
 import argparse
 import csv
