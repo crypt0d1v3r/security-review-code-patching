@@ -3,3 +3,4 @@ venv/*
 metadata_grounding_study.egg-info/*
 *.pyc
 results/*
+aggregate_out/*

@@ -1,7 +1,7 @@
 {
 	"input_llm": {
-		"provider": "ollama",
-		"model": "gpt-oss:20b"
+		"provider": "anthropic",
+		"model": "claude-haiku-5-5"
 	},
 	"supported_providers": [
 		"ollama",

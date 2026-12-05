@@ -4,6 +4,7 @@ import time
 from .model_api import ModelAPI
 from .corpus import SKEW_VALUES, load_code_samples
 from .harness import review_code_sample
+from . import figure_generation
 
 def build_command_tree() -> argparse.ArgumentParser:
     """
@@ -16,6 +17,8 @@ def build_command_tree() -> argparse.ArgumentParser:
     tmp.add_argument("--config", type=Path, default=Path("config.json"))
     tmp.add_argument("--output", type=Path, default=Path(f"results/run_{int(time.time())}.jsonl"),
                     help="JSONL file for results (default: results/run_<timestamp>.jsonl)")
+    figure_generation.add_arguments(subparser.add_parser(
+        "figures", help="Analyze harness results and generate tables and figures"))
     return argparser
 
 def main(argv: list[str] | None = None) -> int:
@@ -28,6 +31,8 @@ def main(argv: list[str] | None = None) -> int:
     """
     argparser = build_command_tree()
     args = argparser.parse_args(argv)
+    if args.command == "figures":
+        return figure_generation.run(args)
     if args.command == "run":
         with open(args.config, "r") as f:
             config = json.load(f)

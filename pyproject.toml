@@ -9,8 +9,12 @@ description = "Security Review of patching techniques with biased comments using
 requires-python = ">=3.11"
 dependencies = ["openai", "anthropic", "ollama", "google-genai"]
 
+[project.optional-dependencies]
+analysis = ["matplotlib"]
+
 [project.scripts]
 metadata-study = "metadata_study.cli:main"
+gen-figures = "metadata_study.figure_generation:main"
 
 [tool.setuptools.packages.find]
 include = ["metadata_study*"]
